@@ -1,0 +1,124 @@
+
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "8001 - Medicos",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "main:app",
+        "--app-dir", "medicos-service",
+        "--port", "8001"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "8002 - Pacientes",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "main:app",
+        "--app-dir", "pacientes-service",
+        "--port", "8002"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "8003 - Citas",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "main:app",
+        "--app-dir", "citas-service",
+        "--port", "8003"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "8004 - Facturacion",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "main:app",
+        "--app-dir", "facturacion-service",
+        "--port", "8004"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "8005 - Recordatorios",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "main:app",
+        "--app-dir", "recordatorios-service",
+        "--port", "8005"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "8006 - Laboratorio",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": [
+        "main:app",
+        "--app-dir", "laboratorio-service",
+        "--port", "8006"
+      ],
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "Worker - Recordatorios",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/recordatorios-service/worker.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    },
+    {
+      "name": "Worker - Laboratorio",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/laboratorio-service/worker.py",
+      "console": "integratedTerminal",
+      "cwd": "${workspaceFolder}",
+      "python": "${workspaceFolder}/venv/Scripts/python.exe"
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Sistema Completo - 6 Microservicios + 2 Workers",
+      "configurations": [
+        "8001 - Medicos",
+        "8002 - Pacientes",
+        "8003 - Citas",
+        "8004 - Facturacion",
+        "8005 - Recordatorios",
+        "8006 - Laboratorio",
+        "Worker - Recordatorios",
+        "Worker - Laboratorio"
+      ],
+      "stopAll": true
+    }
+  ]
+}
