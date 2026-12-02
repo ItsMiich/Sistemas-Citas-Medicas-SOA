@@ -1,22 +1,13 @@
-# Entornos virtuales de Python
 venv/
 .venv/
-
-# Caché y archivos compilados de Python
 __pycache__/
 *.py[cod]
 .pytest_cache/
-
-# Bases de datos SQLite y archivos auxiliares
 *.db
 *.db-journal
-*.db-shm
 *.db-wal
-
-# Configuración local y credenciales
+*.db-shm
 .env
 .env.*
 !.env.example
-
-# Logs locales
 *.log
