@@ -90,15 +90,15 @@ Con los seis servicios iniciados:
 .\venv\Scripts\python.exe pruebas/prueba.py dlq
 ```
 
-Para la prueba de desacoplamiento, utiliza terminales separadas o inicios individuales en VS Code. Detén únicamente el puerto 8005, ejecuta `pruebas/prueba.py acumular`, vuelve a iniciar 8005 y ejecuta `pruebas/prueba.py consumir --cita-id ID_DE_LA_CITA`. El script comprueba la acumulación y la recuperación. La [colección cURL](pruebas/solicitudes-curl.md) permite repetir las peticiones manualmente.
+Para la prueba de desacoplamiento, utiliza terminales separadas o inicios individuales en VS Code. Detén únicamente el puerto 8005, ejecuta `pruebaprueba.py acumular`s/, vuelve a iniciar 8005 y ejecuta `pruebas/prueba.py consumir --cita-id ID_DE_LA_CITA`. El script comprueba la acumulación y la recuperación. La [colección cURL](pruebas/solicitudes-curl.md) permite repetir las peticiones manualmente.
 
 ## 7. Evidencias de funcionamiento
 
-| Evidencia                           | Captura                                                   |
-| ----------------------------------- | --------------------------------------------------------- |
-| Swagger UI del Orquestador          | [swagger-orquestador.png](docs/swagger-orquestador.png)   |
-| Exchanges de RabbitMQ               | [rabbitmq-exchanges.png](docs/rabbitmq-exchanges.png)     |
-| Colas de RabbitMQ y mensajes en DLQ | [rabbitmq-colas-y-dlq.png](docs/rabbitmq-colas-y-dlq.png) |
-| Compensación tras un pago rechazado | [rollback.png](docs/rollback.png)                         |
+| Evidencia                           | Captura                                                                             |
+| ----------------------------------- | ----------------------------------------------------------------------------------- |
+| Swagger UI del Orquestador          | [Orquestador1.png](docs/Orquestador1.png) [Orquestador2.png](docs/Orquestador2.png) |
+| Exchanges de RabbitMQ               | [rabbitmq-exchanges.png](docs/rabbitmq-exchanges.png)                               |
+| Colas de RabbitMQ y mensajes en DLQ | [rabbitmq-colas-y-dlq.png](docs/rabbitmq-colas-y-dlq.png)                           |
+| Compensación tras un pago rechazado | [rollback.png](docs/Rollback.png)                                                   |
 
 El repositorio de entrega es [ItsMiich/Sistemas-Citas-Medicas-SOA](https://github.com/ItsMiich/Sistemas-Citas-Medicas-SOA).
